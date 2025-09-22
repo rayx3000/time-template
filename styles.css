@@ -1,0 +1,65 @@
+*{
+    font-family: 'IBM Flex Mono', consolas;
+}
+
+body{
+    background-image: url(assets/wallpaper.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.time-container{
+    width: 100vw;
+    backdrop-filter: blur(5px);
+    background-color: rgba(65, 53, 53, 0.123);
+}
+
+.time-container h1{
+    font-size: 5em;
+    color: rgb(180, 12, 68);
+    margin-bottom: -5px;
+}
+
+.time-container h2{
+    color: rgb(228, 111, 156);
+    font-size: 1.8em;
+}
+
+@media(max-width: 700px) {
+    .time-container{
+        margin-top: -30px;
+    }
+    .time-container h1{
+        font-size: 3.25em;
+    }
+
+    .time-container h2{
+        font-size: 1.25em;
+    }
+}
+
+@media (max-width: 350px) {
+    .time-container{
+        margin-top: -50px;
+    }
+    .time-container h1{
+       font-size: 2.5em;
+    }
+
+    .time-container h2{
+        font-size: 0.9em;
+    }
+}
